@@ -1,0 +1,10 @@
+{
+  "id": "coco",
+  "displayName": "Coco",
+  "description": "Un gato cariñoso que acompaña tu día.",
+  "spritesheetPath": "spritesheet.png",
+  "animations": {
+    "wave": { "frames": [24, 25, 26, 27], "fps": 5, "loop": true },
+    "review": { "frames": [64, 65, 66, 67], "fps": 4, "loop": true }
+  }
+}

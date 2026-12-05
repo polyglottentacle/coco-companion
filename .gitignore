@@ -1,0 +1,17 @@
+# Private configuration and secrets: never commit them
+sorgenti/app/src/main/assets/config.json
+sorgenti/server/personalidad.md
+*.keystore
+*.jks
+.env
+
+# Build outputs, dependencies and runtime data
+sorgenti/build/
+sorgenti/desktop/node_modules/
+voce-locale/venv/
+voce-locale/campione.wav
+voce-locale/uscite/
+*.sqlite3*
+*.apk
+*.log
+__pycache__/

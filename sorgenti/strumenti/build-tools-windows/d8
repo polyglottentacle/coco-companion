@@ -1,0 +1,2 @@
+#!/bin/sh
+exec java -cp "C:/Users/docum/AppData/Local/Android/Sdk/build-tools/35.0.0/lib/d8.jar" com.android.tools.r8.D8 "$@"

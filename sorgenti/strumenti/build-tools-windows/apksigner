@@ -1,0 +1,2 @@
+#!/bin/sh
+exec java -jar "C:/Users/docum/AppData/Local/Android/Sdk/build-tools/35.0.0/lib/apksigner.jar" "$@"

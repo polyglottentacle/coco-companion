@@ -1,0 +1,9 @@
+{
+  "name": "coco-desktop",
+  "version": "0.1.0",
+  "description": "Coco sulla scrivania — compagno animato nel formato pet di Codex",
+  "main": "main.js",
+  "type": "module",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "^33.0.0" }
+}
